@@ -1,0 +1,4 @@
+site,nominal_height_mm,circumference_mm,circumference_true_mm,engine_minus_truth_mm,hull_minus_surface_mm,sensitivity_local_mm_per_cm,sensitivity_extended_mm_per_cm,mean_slope_pm5cm_mm_per_cm
+hip,60.0,901.49,901.645,-0.1554,-0.0,14.533,16.468,13.134
+waist,250.0,777.3,777.434,-0.1342,-0.0,1.363,3.252,0.223
+chest,480.0,910.307,910.465,-0.1575,-0.0,12.587,12.967,11.071

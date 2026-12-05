@@ -1,0 +1,8 @@
+case,sensitivity_mm_per_cm,placement_sd_mm,sigma_circumference_mm,mdc95_mm,mdc95_cm,supports_weekly_5mm,supports_monthly_20mm
+"waist, tape level within ±2 cm",1.363,5.0,0.681,1.889,0.189,yes,yes
+"waist, tape level within ±5 cm",3.252,5.0,1.626,4.507,0.451,yes,yes
+"chest, tape level within ±2 cm",12.587,5.0,6.293,17.445,1.744,no,yes
+"chest, tape level within ±5 cm",12.967,5.0,6.483,17.971,1.797,no,yes
+"hip, tape level within ±2 cm",14.533,5.0,7.267,20.142,2.014,no,no
+"hip, tape level within ±5 cm",16.468,5.0,8.234,22.823,2.282,no,no
+"adaptive rule, 5 mm scan grid",1.363,1.44,0.197,0.545,0.055,yes,yes

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="420" viewBox="0 0 700 420">
+<rect width="700" height="420" fill="white"/>
+<line x1="78" y1="289.4" x2="672" y2="289.4" stroke="#e8e8e8"/>
+<text x="70" y="293.4" font-family="Segoe UI, Arial" font-size="11" text-anchor="end" fill="#555">-1</text>
+<line x1="78" y1="204.5" x2="672" y2="204.5" stroke="#e8e8e8"/>
+<text x="70" y="208.5" font-family="Segoe UI, Arial" font-size="11" text-anchor="end" fill="#555">0</text>
+<line x1="78" y1="119.6" x2="672" y2="119.6" stroke="#e8e8e8"/>
+<text x="70" y="123.6" font-family="Segoe UI, Arial" font-size="11" text-anchor="end" fill="#555">1</text>
+<line x1="78" y1="34.8" x2="672" y2="34.8" stroke="#e8e8e8"/>
+<text x="70" y="38.8" font-family="Segoe UI, Arial" font-size="11" text-anchor="end" fill="#555">2</text>
+<line x1="78" y1="362" x2="672" y2="362" stroke="#333" stroke-width="1"/>
+<line x1="78" y1="24" x2="78" y2="362" stroke="#333" stroke-width="1"/>
+<line x1="78.0" y1="362" x2="78.0" y2="367" stroke="#333"/>
+<text x="78.0" y="382" font-family="Segoe UI, Arial" font-size="11" text-anchor="middle" fill="#555">0</text>
+<line x1="152.2" y1="362" x2="152.2" y2="367" stroke="#333"/>
+<text x="152.2" y="382" font-family="Segoe UI, Arial" font-size="11" text-anchor="middle" fill="#555">1</text>
+<line x1="226.5" y1="362" x2="226.5" y2="367" stroke="#333"/>
+<text x="226.5" y="382" font-family="Segoe UI, Arial" font-size="11" text-anchor="middle" fill="#555">2</text>
+<line x1="300.8" y1="362" x2="300.8" y2="367" stroke="#333"/>
+<text x="300.8" y="382" font-family="Segoe UI, Arial" font-size="11" text-anchor="middle" fill="#555">3</text>
+<line x1="375.0" y1="362" x2="375.0" y2="367" stroke="#333"/>
+<text x="375.0" y="382" font-family="Segoe UI, Arial" font-size="11" text-anchor="middle" fill="#555">4</text>
+<line x1="449.2" y1="362" x2="449.2" y2="367" stroke="#333"/>
+<text x="449.2" y="382" font-family="Segoe UI, Arial" font-size="11" text-anchor="middle" fill="#555">5</text>
+<line x1="523.5" y1="362" x2="523.5" y2="367" stroke="#333"/>
+<text x="523.5" y="382" font-family="Segoe UI, Arial" font-size="11" text-anchor="middle" fill="#555">6</text>
+<line x1="597.8" y1="362" x2="597.8" y2="367" stroke="#333"/>
+<text x="597.8" y="382" font-family="Segoe UI, Arial" font-size="11" text-anchor="middle" fill="#555">7</text>
+<line x1="672.0" y1="362" x2="672.0" y2="367" stroke="#333"/>
+<text x="672.0" y="382" font-family="Segoe UI, Arial" font-size="11" text-anchor="middle" fill="#555">8</text>
+<text x="375" y="406" font-family="Segoe UI, Arial" font-size="12" text-anchor="middle" fill="#333">simulated waist reduction (cm)</text>
+<text x="20" y="193" font-family="Segoe UI, Arial" font-size="12" text-anchor="middle" fill="#333" transform="rotate(-90 20 193)">reported minus true change (mm)</text>
+<polyline points="78.0,204.5 152.2,205.3 226.5,213.1 300.8,221.2 375.0,236.2 449.2,251.2 523.5,269.1 597.8,290.6 672.0,312.0" fill="none" stroke="#c0392b" stroke-width="2"/>
+<circle cx="78.0" cy="204.5" r="2.8" fill="#c0392b"/>
+<circle cx="152.2" cy="205.3" r="2.8" fill="#c0392b"/>
+<circle cx="226.5" cy="213.1" r="2.8" fill="#c0392b"/>
+<circle cx="300.8" cy="221.2" r="2.8" fill="#c0392b"/>
+<circle cx="375.0" cy="236.2" r="2.8" fill="#c0392b"/>
+<circle cx="449.2" cy="251.2" r="2.8" fill="#c0392b"/>
+<circle cx="523.5" cy="269.1" r="2.8" fill="#c0392b"/>
+<circle cx="597.8" cy="290.6" r="2.8" fill="#c0392b"/>
+<circle cx="672.0" cy="312.0" r="2.8" fill="#c0392b"/>
+<polyline points="78.0,204.5 152.2,185.4 226.5,204.9 300.8,226.4 375.0,247.9 449.2,269.3 523.5,290.9 597.8,312.4 672.0,333.8" fill="none" stroke="#e67e22" stroke-width="2"/>
+<circle cx="78.0" cy="204.5" r="2.8" fill="#e67e22"/>
+<circle cx="152.2" cy="185.4" r="2.8" fill="#e67e22"/>
+<circle cx="226.5" cy="204.9" r="2.8" fill="#e67e22"/>
+<circle cx="300.8" cy="226.4" r="2.8" fill="#e67e22"/>
+<circle cx="375.0" cy="247.9" r="2.8" fill="#e67e22"/>
+<circle cx="449.2" cy="269.3" r="2.8" fill="#e67e22"/>
+<circle cx="523.5" cy="290.9" r="2.8" fill="#e67e22"/>
+<circle cx="597.8" cy="312.4" r="2.8" fill="#e67e22"/>
+<circle cx="672.0" cy="333.8" r="2.8" fill="#e67e22"/>
+<polyline points="78.0,204.5 152.2,185.4 226.5,166.5 300.8,147.4 375.0,128.4 449.2,109.3 523.5,90.3 597.8,71.3 672.0,52.2" fill="none" stroke="#27ae60" stroke-width="2"/>
+<circle cx="78.0" cy="204.5" r="2.8" fill="#27ae60"/>
+<circle cx="152.2" cy="185.4" r="2.8" fill="#27ae60"/>
+<circle cx="226.5" cy="166.5" r="2.8" fill="#27ae60"/>
+<circle cx="300.8" cy="147.4" r="2.8" fill="#27ae60"/>
+<circle cx="375.0" cy="128.4" r="2.8" fill="#27ae60"/>
+<circle cx="449.2" cy="109.3" r="2.8" fill="#27ae60"/>
+<circle cx="523.5" cy="90.3" r="2.8" fill="#27ae60"/>
+<circle cx="597.8" cy="71.3" r="2.8" fill="#27ae60"/>
+<circle cx="672.0" cy="52.2" r="2.8" fill="#27ae60"/>
+<rect x="92" y="36" width="190" height="64" fill="white" fill-opacity="0.92" stroke="#ddd"/>
+<line x1="100" y1="54" x2="120" y2="54" stroke="#c0392b" stroke-width="2"/>
+<text x="126" y="58" font-family="Segoe UI, Arial" font-size="11" fill="#333">adaptive, fine scan</text>
+<line x1="100" y1="72" x2="120" y2="72" stroke="#e67e22" stroke-width="2"/>
+<text x="126" y="76" font-family="Segoe UI, Arial" font-size="11" fill="#333">adaptive, 16-step</text>
+<line x1="100" y1="90" x2="120" y2="90" stroke="#27ae60" stroke-width="2"/>
+<text x="126" y="94" font-family="Segoe UI, Arial" font-size="11" fill="#333">anchored</text>
+</svg>
